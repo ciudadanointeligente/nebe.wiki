@@ -1,6 +1,6 @@
 Los reportes se encuentran organizados dentro de la carpeta _reports. Este se compone de dos partes, la primera, se encuentra entre los delimitadores '---'
 
-**layout**: Corresponde a la capa que utilizará para el despliegue de este contenido, para este caso "report" el cual se encuentra dentro de la carpeta "_layouts" bajo el mismo nombre (report.html).
+**layout**: Corresponde a la plantilla que se utilizará para el despliegue del contenido, para este caso "report" el cual se encuentra dentro de la carpeta "_layouts" bajo el mismo nombre (report.html).
 
 **published**: Solo permite dos valores (true,false) el cual permite publicar o despublicar (borrador) un reporte.
 
@@ -8,7 +8,7 @@ Los reportes se encuentran organizados dentro de la carpeta _reports. Este se co
 
 **title**: Título del reporte
 
-**description**: Descripción de un reporte, pequeño extracto del reporte.
+**description**: Pequeña descripción de un reporte.
 
 **author**: Nombre del monitor, comunidad, investigador a cargo del reporte.
 
