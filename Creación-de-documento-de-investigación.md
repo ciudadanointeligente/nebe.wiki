@@ -15,3 +15,9 @@ Las investigaciones/documentos se encuentran organizados dentro de la carpeta _i
 **author**: Nombre del Investigador a cargo de la investigación/documento.
 
 **link**: enlace a la investigación/documento puede estar localmente o en la nube.
+
+**chapters**: conjunto de arreglo que contiene title y permalink. La variable Title hace referencia al título que contendrá el capítulo, el cual se verá reflejado en el costado derecho del artículo. La variable permalink hace referencia al ancla que permitirá alcanzar el contenido de la investigación.
+
+El contenido de la investigación puede ser escrito usando [Markdown](https://daringfireball.net/projects/markdown/basics) y/o HTML
+
+####Imágenes
